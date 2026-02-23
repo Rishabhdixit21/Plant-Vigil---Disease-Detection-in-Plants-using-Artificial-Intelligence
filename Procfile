@@ -1,0 +1,1 @@
+web: gunicorn flask_app.application:app --workers 1 --preload
